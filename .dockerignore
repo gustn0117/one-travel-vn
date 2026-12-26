@@ -1,6 +1,4 @@
-.git
-.gitignore
-.dockerignore
-Dockerfile
-.DS_Store
-*.md
+*
+!index.html
+!src
+**/.DS_Store
